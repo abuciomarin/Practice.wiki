@@ -1,6 +1,8 @@
-# Heading 1
-## Heading 2
-### Heading 3
+# Table of Contents
+
+- [First Page](#First-Page)
+- [Second Page](#Second-Page)
+
 
 | Thing       | Goes here | Other thing | 
 | :---:        |    :----:   | :---: |
